@@ -1,0 +1,19 @@
+name: Dr. Ada Researcher
+position: Postdoctoral Researcher in Computational Biology
+institution: Example University
+location: Lausanne, Switzerland
+email: ada.researcher@example.edu
+orcid: https://orcid.org/0000-0000-0000-0000
+github: https://github.com/yourusername
+google_scholar: https://scholar.google.com/
+linkedin: https://www.linkedin.com/
+research_summary: >-
+  I study how ecological interactions, resource competition, and environmental
+  variation shape microbial communities. My work combines experiments,
+  mathematical modeling, and data analysis to understand coexistence,
+  stability, and adaptation.
+interests:
+  - Microbial ecology
+  - Consumer-resource modeling
+  - Evolution in communities
+  - Computational biology

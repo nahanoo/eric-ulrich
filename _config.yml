@@ -1,0 +1,30 @@
+title: Dr. Ada Researcher
+email: ada.researcher@example.edu
+description: Academic website for research, publications, teaching, and contact information.
+baseurl: ""
+url: ""
+
+template: classic
+show_news: true
+show_publication_years: true
+
+markdown: kramdown
+permalink: pretty
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+collections:
+  pages:
+    output: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+
+exclude:
+  - README.md
+  - vendor/
+  - .bundle/

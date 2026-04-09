@@ -1,0 +1,12 @@
+:root {
+  --bg: #f8fafc;
+  --panel: #ffffff;
+  --text: #1f2937;
+  --muted: #64748b;
+  --line: #dbe3ec;
+  --accent: #1d4ed8;
+  --accent-contrast: #ffffff;
+  --shadow: 0 10px 30px rgba(29, 78, 216, 0.08);
+  --font-body: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-heading: var(--font-body);
+}

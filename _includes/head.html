@@ -1,0 +1,15 @@
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  {% seo %}
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  {% case site.template %}
+    {% when 'minimal' %}
+      <link rel="stylesheet" href="{{ '/assets/css/themes/minimal.css' | relative_url }}">
+    {% when 'serif' %}
+      <link rel="stylesheet" href="{{ '/assets/css/themes/serif.css' | relative_url }}">
+    {% else %}
+      <link rel="stylesheet" href="{{ '/assets/css/themes/classic.css' | relative_url }}">
+  {% endcase %}
+</head>

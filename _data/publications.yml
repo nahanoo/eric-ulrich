@@ -1,0 +1,23 @@
+- year: 2026
+  authors: Ada Researcher, C. Collaborator, and P. I.
+  title: Resource competition and coexistence in structured microbial communities
+  journal: Journal of Theoretical Ecology
+  links:
+    - label: DOI
+      url: https://doi.org/10.0000/example-doi-1
+    - label: Preprint
+      url: https://example.org/preprint
+- year: 2025
+  authors: Ada Researcher and T. Mentor
+  title: Cross-feeding reshapes invasion dynamics in synthetic communities
+  journal: Microbial Systems
+  links:
+    - label: DOI
+      url: https://doi.org/10.0000/example-doi-2
+- year: 2024
+  authors: Ada Researcher, M. Colleague, and T. Mentor
+  title: A practical framework for linking experiments and ecological models
+  journal: Methods in Quantitative Biology
+  links:
+    - label: PDF
+      url: https://example.org/paper.pdf
